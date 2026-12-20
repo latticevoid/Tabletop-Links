@@ -1,0 +1,6 @@
+{
+  "name": "Tabletop Links",
+  "description": "A 3D tabletop mini-golf game across nine handcrafted diorama holes with ramps, moving bumpers, aim-and-power drag controls, par tracking, and hole-in-one celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
