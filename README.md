@@ -1,8 +1,7 @@
 <div align="center">
 
-<div align="center" style="width: 100%; height: 280px; overflow: hidden; border-radius: 12px;">
-  <img src="/image.jpg" alt="Tabletop Links" width="100%" height="280" style="width: 100%; height: 280px; object-fit: cover; object-position: center; display: block;" />
-</div>
+<img src="/image.jpg" alt="Tabletop Links" width="100%" />
+
 
 # Tabletop Links
 
